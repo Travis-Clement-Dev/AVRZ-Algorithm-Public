@@ -3,7 +3,7 @@
 **Current Version:** v1.0.0  
 **Language:** Pine Script™ v6
 
-![Banner Image of Chart](link_to_screenshot.png)
+<img width="1774" height="848" alt="image" src="https://github.com/user-attachments/assets/f49bc3aa-5a97-4fd6-b166-ba41a913d3e6" />
 
 ## 🛡️ Overview
 AVRZ is a specialized decision-support system designed to identify institutional absorption. Unlike standard reversal indicators, AVRZ filters out weak price probes and only signals when significant volume (>2.0 Sigma) steps in to defend a price level.
